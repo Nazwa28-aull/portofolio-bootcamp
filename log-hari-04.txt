@@ -1,0 +1,5 @@
+commit 3642a2f9e502b13838442ed008417200fa2f5fbc
+Author: Nazwa <nazwarizkiaulia0@gmail.com>
+Date:   Fri Jul 25 11:11:44 2025 +0800
+
+    Commit pertama: Inisialisasi proyek dan tugas hari 1 & 2
